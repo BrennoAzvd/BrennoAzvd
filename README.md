@@ -21,19 +21,11 @@
 
 A empresa tinha 6 bancos de dados separados, com cadastros duplicados e números que não batiam entre os sistemas. Participei da unificação em uma única base no Supabase, ligada a um HUB com cadastro e login únicos para 11 sistemas.
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {
-  "fontFamily": "-apple-system, Segoe UI, Helvetica, Arial, sans-serif",
-  "primaryColor": "#161b22", "primaryTextColor": "#e6edf3", "primaryBorderColor": "#61affe",
-  "lineColor": "#49cc90", "edgeLabelBackground": "#0d1117"
-}}}%%
-flowchart LR
-    A[("6 bancos<br/>separados")] --> B["Backup e<br/>mapeamento"]
-    B --> C["Modelagem do<br/>banco unificado"]
-    C --> D[("Base única<br/>Supabase")]
-    D --> E["HUB<br/>cadastro e login únicos"]
-    E --> F["11 sistemas"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rf-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/rf-light.svg">
+  <img src="assets/rf-dark.svg" alt="Fluxo da unificação: 6 bancos separados, backup e mapeamento, modelagem do banco unificado, base única no Supabase, HUB com cadastro e login únicos e 11 sistemas." width="100%">
+</picture>
 
 Minha parte foi o backup dos dados, o mapeamento das tabelas, a modelagem do novo banco, a migração dos dados e o ajuste das aplicações para usar a base nova. Também participo da automação de processos internos.
 
