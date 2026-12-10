@@ -34,6 +34,10 @@ Minha parte foi o backup dos dados, o mapeamento das tabelas, a modelagem do nov
 
 Coordeno a diretoria executiva da empresa júnior de desenvolvimento de software da UFC. Antes, fui assessor administrativo-financeiro, de set/2024 a dez/2025.
 
+<a href="https://loadingjr.com.br/"><img src="assets/loading/home.jpg" alt="Página inicial do site da Loading Desenvolvimento Jr.: logo, a frase 'Tirando ideias do papel' e os botões de contato sobre fundo roxo com símbolos de código em 3D." width="100%"></a>
+
+<p align="center"><a href="https://loadingjr.com.br/">loadingjr.com.br</a></p>
+
 ## ![GET](https://img.shields.io/badge/GET-61affe?style=for-the-badge) `/projetos`
 
 ### SS Higienizações
