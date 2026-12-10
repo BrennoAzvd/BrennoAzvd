@@ -50,6 +50,8 @@ Landing page para uma empresa de higienização de estofados de Hidrolândia (CE
 
 MVP de aplicação web da UFC com a Santa Casa de Sobral para identificar reações adversas a transfusões de sangue. Sou voluntário no front-end, com Next.js, React e TypeScript. Fiz a autenticação com JWT, os perfis de acesso e os checklists de monitoramento. As telas seguem a LGPD para dados de saúde, e o app funciona offline como PWA.
 
+<img src="assets/hemo/login.png" alt="Tela de login da Hemovigilância Ativa: brasão da UFC, título do app e campos de matrícula e senha sobre fundo azul." width="100%">
+
 <details>
 <summary><b>Projetos de estudo</b></summary>
 
