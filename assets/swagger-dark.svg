@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%">
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,Roboto,Helvetica,Arial,sans-serif}
+    .mono{font-family:Consolas,'SFMono-Regular',monospace}
+    .k{fill:#a5d6ff}.s{fill:#ffd580}.p{fill:#e6edf3}
+    .cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+  </style>
+  <rect width="1200" height="340" rx="18" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#30363d"/>
+
+  <!-- cabeçalho -->
+  <g class="sans">
+    <text x="48" y="72" font-size="34" font-weight="800" fill="#e6edf3">Brenno Azevedo API</text>
+    <rect x="418" y="48" width="58" height="22" rx="11" fill="#484f58"/><text x="447" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">2026</text>
+    <rect x="482" y="48" width="62" height="22" rx="11" fill="#89bf04"/><text x="513" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">OAS 3.0</text>
+    <text x="50" y="100" font-size="14.5" fill="#e6edf3">Estudante de Engenharia da Computação na UFC, em Sobral (CE).</text>
+    <text x="50" y="120" font-size="14.5" fill="#e6edf3">Estágio na RF Group · Diretor Presidente da Loading Jr.</text>
+  </g>
+
+  <!-- endpoints -->
+  <g class="sans" font-size="14">
+    <rect x="48" y="146" width="560" height="38" rx="5" fill="#61affe" fill-opacity="0.08" stroke="#61affe" stroke-opacity="0.6"/>
+    <rect x="54" y="152" width="64" height="26" rx="4" fill="#61affe"/><text x="86" y="170" text-anchor="middle" font-weight="700" font-size="13" fill="#fff">GET</text>
+    <text x="132" y="171" class="mono" font-weight="700" fill="#e6edf3">/brenno</text><text x="232" y="171" fill="#e6edf3">Quem sou</text>
+    <path d="M590 162 l-6 6 l-6 -6" fill="none" stroke="#e6edf3" stroke-width="2" transform="translate(0 -2) rotate(180 584 165)"/>
+
+    <rect x="48" y="192" width="560" height="38" rx="5" fill="#61affe" fill-opacity="0.08" stroke="#61affe" stroke-opacity="0.6"/>
+    <rect x="54" y="198" width="64" height="26" rx="4" fill="#61affe"/><text x="86" y="216" text-anchor="middle" font-weight="700" font-size="13" fill="#fff">GET</text>
+    <text x="132" y="217" class="mono" font-weight="700" fill="#e6edf3">/projetos</text><text x="232" y="217" fill="#e6edf3">SS Higienizações, Hemovigilância, testes</text>
+
+    <rect x="48" y="238" width="560" height="38" rx="5" fill="#61affe" fill-opacity="0.08" stroke="#61affe" stroke-opacity="0.6"/>
+    <rect x="54" y="244" width="64" height="26" rx="4" fill="#61affe"/><text x="86" y="262" text-anchor="middle" font-weight="700" font-size="13" fill="#fff">GET</text>
+    <text x="132" y="263" class="mono" font-weight="700" fill="#e6edf3">/stack</text><text x="232" y="263" fill="#e6edf3">Java, C#, React, PostgreSQL, Docker</text>
+
+    <rect x="48" y="284" width="560" height="38" rx="5" fill="#49cc90" fill-opacity="0.08" stroke="#49cc90" stroke-opacity="0.6"/>
+    <rect x="54" y="290" width="64" height="26" rx="4" fill="#49cc90"/><text x="86" y="308" text-anchor="middle" font-weight="700" font-size="13" fill="#fff">POST</text>
+    <text x="132" y="309" class="mono" font-weight="700" fill="#e6edf3">/contato</text><text x="232" y="309" fill="#e6edf3">linkedin.com/in/brennoazevedo</text>
+  </g>
+
+  <!-- resposta -->
+  <g class="sans">
+    <text x="648" y="44" font-size="13" font-weight="700" fill="#e6edf3">Responses</text>
+    <text x="648" y="68" font-size="13" fill="#e6edf3">Code</text><text x="720" y="68" font-size="13" fill="#e6edf3">Details</text>
+    <text x="648" y="94" font-size="14" font-weight="700" fill="#49cc90">200</text><text x="720" y="94" font-size="13" fill="#e6edf3">Response body</text>
+  </g>
+  <rect x="720" y="106" width="440" height="216" rx="6" fill="#161b22" stroke="#30363d"/>
+  <g class="mono" font-size="13.5">
+    <text x="738" y="134" class="p">{</text>
+    <text x="756" y="158"><tspan class="k">"curso"</tspan><tspan class="p">: </tspan><tspan class="s">"Eng. da Computação"</tspan><tspan class="p">,</tspan></text>
+    <text x="756" y="182"><tspan class="k">"cidade"</tspan><tspan class="p">: </tspan><tspan class="s">"Sobral, CE"</tspan><tspan class="p">,</tspan></text>
+    <text x="756" y="206"><tspan class="k">"estagio"</tspan><tspan class="p">: </tspan><tspan class="s">"RF Group"</tspan><tspan class="p">,</tspan></text>
+    <text x="756" y="230"><tspan class="k">"feito"</tspan><tspan class="p">: </tspan><tspan class="s">"6 bancos → 1"</tspan><tspan class="p">,</tspan></text>
+    <text x="756" y="254"><tspan class="k">"empresa_jr"</tspan><tspan class="p">: </tspan><tspan class="s">"Loading Jr."</tspan><tspan class="p">,</tspan></text>
+    <text x="756" y="278"><tspan class="k">"ia"</tspan><tspan class="p">: </tspan><tspan class="s">"Claude Code"</tspan></text>
+    <text x="738" y="302" class="p">}<tspan class="cur" style="fill:#49cc90"> ▍</tspan></text>
+  </g>
+</svg>

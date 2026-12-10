@@ -1,50 +1,78 @@
 <div align="center">
 
-  <img src="./assets/hero-banner.svg" width="100%" alt="Brenno Azevedo, Engenharia da Computação na UFC" />
+<a href="https://www.linkedin.com/in/brennoazevedo/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/swagger-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/swagger-light.svg">
+  <img src="assets/swagger-dark.svg" alt="Brenno Azevedo API: estudante de Engenharia da Computação na UFC, em Sobral (CE), estágio na RF Group e Diretor Presidente da Loading Jr." width="100%">
+</picture>
+</a>
 
-  <br/>
+<br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=19&duration=3200&pause=1000&color=4ADE80&center=true&vCenter=true&width=780&lines=Engenharia+da+Computa%C3%A7%C3%A3o+%C2%B7+UFC;APIs+REST+com+Java%2FSpring+Boot+e+ASP.NET+Core;Front-end+com+React%2C+Next.js+e+TypeScript;Est%C3%A1gio+de+tecnologia+no+RF+Group+%C2%B7+Loading+Jr." alt="Engenharia da Computação · APIs REST · Front-end · RF Group e Loading Jr." />
-
-  <br/>
-
-  <p align="center">
-    <a href="https://www.linkedin.com/in/brennoazevedo/"><img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fbrennoazevedo-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=4ade80&labelColor=111827&color=16a34a" alt="LinkedIn" /></a>&nbsp;
-    <a href="https://loadingjr.com.br/"><img src="https://img.shields.io/badge/Loading%20Jr.-loadingjr.com.br-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=4ade80&labelColor=111827&color=1f2937" alt="Loading Jr." /></a>
-  </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brennoazevedo/) [![Loading Jr.](https://img.shields.io/badge/Loading_Jr.-3b4151?style=for-the-badge&logo=googlechrome&logoColor=white)](https://loadingjr.com.br/)
 
 </div>
 
----
+## ![GET](https://img.shields.io/badge/GET-61affe?style=for-the-badge) `/experiencia`
 
-### Sobre mim
+### RF Group · Estagiário de Tecnologia, Sistemas e Inovação
+`ago/2026 – atual`
 
-<div align="center">
-  <img src="./assets/foco.svg" width="100%" alt="Back-end, front-end, testes e infraestrutura" />
-</div>
+A empresa tinha 6 bancos de dados separados, com cadastros duplicados e números que não batiam entre os sistemas. Participei da unificação em uma única base no Supabase, ligada a um HUB com cadastro e login únicos para 11 sistemas.
 
-- **Estágio:** estagiário de tecnologia no [RF Group](https://www.instagram.com/rfeitosagroup/). Participei da unificação de 6 bancos de dados em uma única base no **Supabase**, ligada a um HUB com cadastro e login únicos para 11 sistemas: backup, mapeamento das tabelas, modelagem, migração dos dados e ajuste das aplicações.
-- **Empresa júnior:** Diretor Presidente da [Loading Desenvolvimento Jr.](https://loadingjr.com.br/), empresa júnior de desenvolvimento de software da UFC.
-- **Formação:** Engenharia da Computação na **UFC**, em Sobral. Passei pelo **Open Source Banking** (bolsa em ASP.NET Core), pelo **Mandacaru.dev** (qualidade de software para o mercado financeiro) e pelo bootcamp **DevOps da Atlântico Avanti**.
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {
+  "fontFamily": "-apple-system, Segoe UI, Helvetica, Arial, sans-serif",
+  "primaryColor": "#161b22", "primaryTextColor": "#e6edf3", "primaryBorderColor": "#61affe",
+  "lineColor": "#49cc90", "edgeLabelBackground": "#0d1117"
+}}}%%
+flowchart LR
+    A[("6 bancos<br/>separados")] --> B["Backup e<br/>mapeamento"]
+    B --> C["Modelagem do<br/>banco unificado"]
+    C --> D[("Base única<br/>Supabase")]
+    D --> E["HUB<br/>cadastro e login únicos"]
+    E --> F["11 sistemas"]
+```
 
----
+Minha parte foi o backup dos dados, o mapeamento das tabelas, a modelagem do novo banco, a migração dos dados e o ajuste das aplicações para usar a base nova. Também participo da automação de processos internos.
 
-### Projetos
+### Loading Desenvolvimento Jr. · Diretor Presidente
+`jan/2026 – atual`
 
-| Projeto | O que é | Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **SS Higienizações**<br/>*Landing page para cliente* | Site de uma empresa de higienização de estofados, com animações controladas pela rolagem. | `HTML` · `CSS` · `JavaScript` | [Site](https://ss-higienizacoes.vercel.app) |
-| **Hemovigilância Ativa**<br/>*UFC e Santa Casa de Sobral* | MVP de aplicação web para identificar reações adversas a transfusões de sangue. Trabalho no front-end. | `Next.js` · `React` · `TypeScript` · `PWA` | Privado |
-| **Pirâmide de Testes**<br/>*Projeto de estudo* | Testes nos quatro níveis da pirâmide: unitário, integração, sistema e aceitação com BDD. | `C#` · `.NET 9` · `xUnit` · `SpecFlow` | [Código](https://github.com/BrennoAzvd/Piramide-de-Testes---Desafio) |
-| **API de postagens**<br/>*API REST* | CRUD de usuários e postagens com autenticação JWT e migrações versionadas. | `Java 17` · `Spring Boot 3` · `PostgreSQL` · `Flyway` · `Docker` | [Código](https://github.com/BrennoAzvd/api_gerenciamento_postagens) |
-| **CleanArchitectureAPI**<br/>*API em camadas* | API de usuários em quatro camadas, com casos de uso via MediatR e validação com FluentValidation. | `C#` · `ASP.NET Core` · `MediatR` · `EF Core` | [Código](https://github.com/BrennoAzvd/CleanArchitectureAPI) |
-| **IaC com Terraform e AWS**<br/>*Infraestrutura como código* | Estudo de criação de infraestrutura na AWS com Terraform. | `Terraform` · `AWS` | [Código](https://github.com/BrennoAzvd/IaC-com-Terraform-e-AWS) |
+Coordeno a diretoria executiva da empresa júnior de desenvolvimento de software da UFC. Antes, fui assessor administrativo-financeiro, de set/2024 a dez/2025.
 
----
+## ![GET](https://img.shields.io/badge/GET-61affe?style=for-the-badge) `/projetos`
 
-### Tecnologias
+### SS Higienizações
+![Cliente real](https://img.shields.io/badge/Cliente_real-49cc90?style=flat-square) ![No ar](https://img.shields.io/badge/No_ar-61affe?style=flat-square) ![Repositório privado](https://img.shields.io/badge/Reposit%C3%B3rio_privado-6b7280?style=flat-square)
 
-<div align="center">
+Landing page para uma empresa de higienização de estofados de Hidrolândia (CE). A rolagem conduz a página: uma camada de poeira cobre a tela e vai sendo limpa conforme a pessoa desce, até o antes e depois dos serviços. Feita em HTML, CSS e JavaScript, sem framework.
+
+<a href="https://ss-higienizacoes.vercel.app"><img src="assets/ss/desktop.png" alt="Topo do site da SS Higienizações: título 'Seu sofá parece limpo.' e a ilustração de um sofá com manchas dentro de um círculo verde e azul." width="100%"></a>
+
+<p align="center"><a href="https://ss-higienizacoes.vercel.app">ss-higienizacoes.vercel.app</a></p>
+
+### Hemovigilância Ativa
+![UFC e Santa Casa](https://img.shields.io/badge/UFC_e_Santa_Casa-49cc90?style=flat-square) ![Em andamento](https://img.shields.io/badge/Em_andamento-fca130?style=flat-square) ![Repositório privado](https://img.shields.io/badge/Reposit%C3%B3rio_privado-6b7280?style=flat-square)
+
+MVP de aplicação web da UFC com a Santa Casa de Sobral para identificar reações adversas a transfusões de sangue. Sou voluntário no front-end, com Next.js, React e TypeScript. Fiz a autenticação com JWT, os perfis de acesso e os checklists de monitoramento. As telas seguem a LGPD para dados de saúde, e o app funciona offline como PWA.
+
+<details>
+<summary><b>Projetos de estudo</b></summary>
+
+<br>
+
+| Projeto | O que é | Stack |
+| :--- | :--- | :--- |
+| [Pirâmide de Testes](https://github.com/BrennoAzvd/Piramide-de-Testes---Desafio) | Testes nos quatro níveis da pirâmide: unitário, integração, sistema e aceitação com BDD. 14 testes. | C#, .NET 9, xUnit, SpecFlow |
+| [api_gerenciamento_postagens](https://github.com/BrennoAzvd/api_gerenciamento_postagens) | API REST de postagens com autenticação JWT e migrações versionadas. | Java 17, Spring Boot 3, PostgreSQL, Flyway, Docker |
+| [CleanArchitectureAPI](https://github.com/BrennoAzvd/CleanArchitectureAPI) | API de usuários em quatro camadas, com MediatR e FluentValidation. | C#, ASP.NET Core, EF Core |
+| [IaC-com-Terraform-e-AWS](https://github.com/BrennoAzvd/IaC-com-Terraform-e-AWS) | Primeira infraestrutura na AWS criada com Terraform. | Terraform, AWS |
+
+</details>
+
+## ![GET](https://img.shields.io/badge/GET-61affe?style=for-the-badge) `/stack`
 
 | Área | Tecnologias |
 | :--- | :--- |
@@ -53,28 +81,13 @@
 | **Dados** | <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" alt="PostgreSQL, MySQL, Supabase" /> |
 | **Infra e ferramentas** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,git,github,postman&theme=dark" alt="Docker, Kubernetes, Terraform, AWS, Git, GitHub, Postman" /> |
 
-</div>
+Testes com xUnit e SpecFlow. No dia a dia, uso o Claude Code.
 
----
+## ![POST](https://img.shields.io/badge/POST-49cc90?style=for-the-badge) `/contato`
 
-### Atividade no GitHub
+O caminho mais rápido é o [LinkedIn](https://www.linkedin.com/in/brennoazevedo/).
 
-<div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BrennoAzvd&theme=github_dark" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://streak-stats.demolab.com?user=BrennoAzvd&theme=dark&background=0A0A0A&border=1E293B&stroke=1E293B&ring=4ADE80&fire=4ADE80&currStreakNum=EDEDED&sideNums=EDEDED&currStreakLabel=4ADE80&sideLabels=A1A1AA&dates=A1A1AA" alt="Sequência de contribuições" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BrennoAzvd&theme=github_dark" alt="Contribuições" />
-</div>
-
----
-
-<div align="center">
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/BrennoAzvd/BrennoAzvd/output/github-snake-dark.svg" width="100%" />
-</div>
-
----
+<br>
 
 <div align="center">
   <sub>Brenno Azevedo · Sobral, Ceará</sub>
